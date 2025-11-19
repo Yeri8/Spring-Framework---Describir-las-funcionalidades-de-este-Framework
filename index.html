@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spring Framework y sus Funcionalidades</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; }
+    h1, h2 { color: #2c3e50; }
+    pre { background: #f4f4f4; padding: 10px; border-radius: 5px; overflow-x: auto; }
+    .section { margin-bottom: 25px; }
+  </style>
+</head>
+<body>
+  <h1>Spring Framework y sus Funcionalidades</h1>
+
+  <div class="section">
+    <p>
+      Spring Framework es un marco de desarrollo para aplicaciones Java que facilita la creación de software modular,
+      mantenible y fácil de probar. Su objetivo principal es reducir la complejidad del desarrollo empresarial mediante la
+      Inversión de Control (IoC) y la Inyección de Dependencias (DI), donde el framework se encarga de crear y gestionar
+      los objetos (beans), evitando código acoplado.
+    </p>
+
+    <p>
+      Entre sus funcionalidades centrales está el <strong>Spring Core</strong>, que contiene el contenedor IoC y permite configurar
+      aplicaciones mediante anotaciones, clases Java o XML. También incluye <strong>Spring AOP</strong>, que permite aplicar lógica
+      transversal como seguridad, auditoría o manejo de transacciones sin mezclarla con el código principal.
+    </p>
+
+    <p>Spring ofrece varios módulos para necesidades comunes:</p>
+    <ul>
+      <li><strong>Spring MVC</strong> para crear aplicaciones web y APIs REST.</li>
+      <li><strong>Spring Data</strong> y Spring ORM para gestionar bases de datos e integrar JPA/Hibernate.</li>
+      <li><strong>Spring Security</strong> para autenticación y autorización.</li>
+      <li><strong>Spring Test</strong> para pruebas unitarias e integración.</li>
+    </ul>
+
+    <p>
+      Con <strong>Spring Boot</strong>, el desarrollo se acelera gracias a la auto-configuración, los starters y un servidor embebido,
+      permitiendo crear aplicaciones listas para producción con poco código.
+    </p>
+  </div>
+
+  <h2>Ventajas</h2>
+  <ul>
+    <li>Modular y flexible: puedes usar solo los módulos que necesitas.</li>
+    <li>Menos código repetitivo gracias a IoC/DI.</li>
+    <li>Ecosistema enorme: Spring Boot, Spring Cloud, Spring Security, etc.</li>
+    <li>Facilita pruebas con Spring Test.</li>
+    <li>Ideal para microservicios por su servidor embebido y auto-configuración.</li>
+  </ul>
+
+  <h2>Desventajas</h2>
+  <ul>
+    <li>Curva de aprendizaje alta.</li>
+    <li>Abstracciones complejas que pueden dificultar la depuración.</li>
+    <li>Puede consumir más memoria si se usa mal.</li>
+    <li>Ecosistema grande que puede ser abrumador.</li>
+  </ul>
+
+  <h2>Funcionalidades más destacadas</h2>
+  <ul>
+    <li><strong>IoC / DI (Spring Core)</strong>: manejo de beans y dependencias.</li>
+    <li><strong>Spring Boot</strong>: auto-configuración y starters.</li>
+    <li><strong>Spring MVC / WebFlux</strong>: APIs REST tradicionales y reactivas.</li>
+    <li><strong>Spring Data</strong>: acceso a datos simplificado.</li>
+    <li><strong>Spring Security</strong>: autenticación y autorización.</li>
+    <li><strong>Spring AOP</strong>: aspectos transversales.</li>
+    <li><strong>@Transactional</strong>: manejo de transacciones.</li>
+    <li><strong>Actuator</strong>: métricas, health checks y monitoreo.</li>
+    <li>Integración y mensajería: RabbitMQ, Kafka.</li>
+    <li>Testing con <strong>@SpringBootTest</strong> y <strong>MockMvc</strong>.</li>
+  </ul>
+
+  <h2>Recomendaciones</h2>
+  <ul>
+    <li>Empezar con Spring Boot.</li>
+    <li>Usar inyección de dependencias por constructor.</li>
+    <li>Mantener arquitectura por capas.</li>
+    <li>Activar Actuator en desarrollo.</li>
+    <li>No usar anotaciones sin entenderlas.</li>
+    <li>Consultar siempre la documentación oficial.</li>
+  </ul>
+</body>
+</html>
